@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="Login in">
+    <input type="text" placeholder="Enter your name" id="name">
+    <br><br>
+    <input type="text" placeholder="Enter your password" id="password">
+    <br><br>
+    <button onclick="Signin()">Sign In</button>
+   </div> 
+   <script>
+        function Signin(){
+            let name=document.getElementById("name").value
+            let password=document.getElementById("password").value
+            let iname=localStorage.getItem("Name")
+            let ipass=localStorage.getItem("Password")
+            if(name===iname && password===ipass){
+                alert("login successful...")
+                
+            }
+            else{
+                alert("Enter valid credentials");
+            }
+
+           
+        }
+   </script>
+</body>
+</html>
